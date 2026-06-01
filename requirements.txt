@@ -1,0 +1,8 @@
+Flask==3.0.0
+flask-cors==4.0.0
+yfinance==0.2.36
+scikit-learn==1.3.2
+numpy==1.26.2
+pandas==2.1.4
+vaderSentiment==3.3.2
+gunicorn==21.2.0
